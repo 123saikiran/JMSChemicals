@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   },
   description:
     "Housekeeping, security, cleaning chemicals and medical uniforms for businesses across Telangana, with a primary focus on Medchal, Hyderabad and Secunderabad.",
+  verification: {
+    google: "Vx3LZc1FpZaMXvxzWcn9IFIKxt8Bt_fcXhnm42NW6aQ",
+  },
   alternates: {
     canonical: "/",
   },
