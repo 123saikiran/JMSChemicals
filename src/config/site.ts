@@ -9,7 +9,7 @@ export const site = {
   name: "Jamuna Manpower Services & Chemicals",
   shortName: "JMS",
   tagline: "Quality People. Quality Chemicals. Trusted Service.",
-  domain: "https://jmsserviceschemicals.com",
+  domain: "https://jmschemicals.vercel.app",
   email: "nagesh.lenga@gmail.com",
   address:
     "H.No. 3-4, Gundla Pochampally, Medchal Dist., Telangana - 500 014",
