@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none" role="img" aria-labelledby="title">
+      <title id="title">Cleaning products for institutional hygiene</title>
+      <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f1e8"/><stop offset="1" stop-color="#dbe9f0"/></linearGradient><linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+      <rect width="1200" height="800" fill="url(#bg)"/>
+      <circle cx="1010" cy="125" r="210" fill="#fff" opacity=".27"/><circle cx="112" cy="700" r="210" fill="#4a9b75" opacity=".07"/>
+      <path d="M0 611q270-93 568-25t632-13v227H0z" fill="#dce9e6" opacity=".83"/>
+      <path d="M0 679q306-54 620-10t580-8" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/>
+      <path d="M70 615h1060" stroke="#9bb1b0" stroke-width="3" opacity=".24"/><g opacity=".75"><circle cx="1047" cy="132" r="16" fill="#fff"/><circle cx="1079" cy="161" r="7" fill="#4a9b75"/><path d="M157 257q25-40 48 0m-24-25v51" fill="none" stroke="#4a9b75" stroke-width="5" stroke-linecap="round" opacity=".43"/></g><path d="M184 551h832" stroke="#96b1ac" stroke-width="6" stroke-linecap="round"/><path d="M255 549l32-138h626l34 138" fill="#fff" opacity=".52" stroke="#bed0cb" stroke-width="5"/><rect x="310" y="464" width="580" height="30" rx="15" fill="#c8ddd2" opacity=".63"/><g transform="translate(265 274) scale(1.18)">
+      <ellipse cx="60" cy="210" rx="58" ry="10" fill="#425c6a" opacity=".15"/>
+      <path d="M38 43q0-12 13-12h34q14 0 14 14v20q34 12 35 45l-4 75q0 17-19 18H27q-18-1-18-19l3-77q2-29 26-40z" fill="#64a779" stroke="#31556a" stroke-width="4"/>
+      <path d="M43 32h32V12H43zM50 12V5h42v8H75" fill="#e9f0e9" stroke="#78928a" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M23 103q0-18 17-18h62q16 0 16 19v51q0 13-14 13H37q-14 0-14-14z" fill="#f5f7f3" opacity=".96"/>
+      <path d="M37 118h44M37 129h31" stroke="#6c8c8a" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+      <circle cx="96" cy="130" r="9" fill="#64a779" opacity=".8"/>
+    </g><g transform="translate(487 205) scale(1.42)">
+      <ellipse cx="60" cy="210" rx="58" ry="10" fill="#425c6a" opacity=".15"/>
+      <path d="M38 43q0-12 13-12h34q14 0 14 14v20q34 12 35 45l-4 75q0 17-19 18H27q-18-1-18-19l3-77q2-29 26-40z" fill="#6d9fc0" stroke="#31556a" stroke-width="4"/>
+      <path d="M46 20h28V8h-28z" fill="#e9f0e9" stroke="#78928a" stroke-width="3"/>
+      <path d="M23 103q0-18 17-18h62q16 0 16 19v51q0 13-14 13H37q-14 0-14-14z" fill="#f5f7f3" opacity=".96"/>
+      <path d="M37 118h44M37 129h31" stroke="#6c8c8a" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+      <circle cx="96" cy="130" r="9" fill="#6d9fc0" opacity=".8"/>
+    </g><g transform="translate(744 277) scale(1.15)">
+      <ellipse cx="60" cy="210" rx="58" ry="10" fill="#425c6a" opacity=".15"/>
+      <path d="M38 43q0-12 13-12h34q14 0 14 14v20q34 12 35 45l-4 75q0 17-19 18H27q-18-1-18-19l3-77q2-29 26-40z" fill="#e1a95e" stroke="#31556a" stroke-width="4"/>
+      <path d="M43 32h32V12H43zM50 12V5h42v8H75" fill="#e9f0e9" stroke="#78928a" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M23 103q0-18 17-18h62q16 0 16 19v51q0 13-14 13H37q-14 0-14-14z" fill="#f5f7f3" opacity=".96"/>
+      <path d="M37 118h44M37 129h31" stroke="#6c8c8a" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+      <circle cx="96" cy="130" r="9" fill="#e1a95e" opacity=".8"/>
+    </g><circle cx="961" cy="267" r="66" fill="#fff" opacity=".55"/><path d="M943 269q18-62 37 0-19 48-37 0z" fill="#71a984"/><path d="M961 213v111" stroke="#619572" stroke-width="5"/>
+      <path d="M0 0h1200v105H0z" fill="url(#shine)" opacity=".26"/>
+    </svg>

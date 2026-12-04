@@ -1,0 +1,173 @@
+import Link from "next/link";
+import {
+  ArrowRight,
+  Check,
+  HeartPulse,
+  Ruler,
+  ShieldCheck,
+  Shirt,
+} from "lucide-react";
+import { InquiryForm } from "@/components/inquiry-form";
+import { PageImage } from "@/components/page-image";
+import { createPageMetadata } from "@/config/seo";
+import { getWhatsAppLink } from "@/config/site";
+
+export const metadata = createPageMetadata(
+  "Medical Uniforms & Scrubs in Telangana | Hyderabad",
+  "Nursing uniforms, scrubs, patient wear and wrap-around gowns for healthcare teams across Telangana, with a primary focus on Hyderabad and nearby areas.",
+  "/medical-uniforms",
+);
+
+const products = [
+  {
+    title: "Nursing uniforms",
+    description: "Multiple colours and fits for male and female nursing staff.",
+    photo: "Nursing uniforms",
+    image: "/assets/nursing-uniforms.svg",
+  },
+  {
+    title: "Scrubs & Lycra scrubs",
+    description: "Stretchable, breathable clinical scrubs for long shifts.",
+    photo: "Scrubs and Lycra scrubs",
+    image: "/assets/clinical-scrubs.svg",
+  },
+  {
+    title: "Patient wear",
+    description: "Comfortable hospital sets designed for ease of movement.",
+    photo: "Hospital patient wear",
+    image: "/assets/patient-wear.svg",
+  },
+  {
+    title: "Patient wear wrap-around",
+    description: "Easy-wear surgical and recovery gowns and wrap-arounds.",
+    photo: "Wrap-around patient wear",
+    image: "/assets/wraparound-gown.svg",
+  },
+];
+
+const qualityPoints = [
+  { title: "Premium quality fabric", icon: ShieldCheck },
+  { title: "Customization available", icon: Ruler },
+  { title: "Durable & comfortable", icon: Shirt },
+  { title: "Trusted by healthcare professionals", icon: HeartPulse },
+];
+
+export default function MedicalUniformsPage() {
+  return (
+    <main>
+      <section className="service-hero">
+        <div className="container service-hero__grid">
+          <div className="service-hero__copy">
+            <p className="eyebrow">Medical uniforms &amp; apparel</p>
+            <h1>All medical uniforms under one roof.</h1>
+            <p className="service-hero__subtitle">
+              Comfortable, considered apparel for healthcare teams.
+            </p>
+            <p className="service-hero__description">
+              Explore everyday clinical wear for hospitals, clinics and care
+              teams. Custom sizing, colour coding and hospital logos are
+              available for bulk requirements.
+            </p>
+            <div className="hero__actions">
+              <Link className="button button--primary" href="#catalog">
+                Request a catalog &amp; quote{" "}
+                <ArrowRight size={17} aria-hidden="true" />
+              </Link>
+              <a
+                className="button button--outline"
+                href={getWhatsAppLink(
+                  "Hello JMS, please share your medical uniform catalog and bulk quote details.",
+                )}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ask on WhatsApp
+              </a>
+            </div>
+          </div>
+          <div className="service-hero__visual">
+            <PageImage
+              src="/assets/healthcare-apparel-collection.svg"
+              alt="Healthcare team wearing a range of professional uniforms"
+            />
+            <div className="service-hero__trust">
+              <HeartPulse size={23} aria-hidden="true" />
+              <span>
+                <strong>Made for care teams</strong>
+                Bulk and customization inquiries welcome
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="section-heading section-heading--center">
+            <p className="eyebrow">Our collection</p>
+            <h2>Apparel for the people who care.</h2>
+            <p>
+              Ask our team about available colours, sizes and options for your
+              organization.
+            </p>
+          </div>
+          <div className="uniform-grid">
+            {products.map((product) => (
+              <article className="uniform-card" key={product.title}>
+                <PageImage
+                  src={product.image}
+                  alt={product.photo}
+                  aspectRatio="portrait"
+                />
+                <div className="uniform-card__copy">
+                  <span className="uniform-card__icon">
+                    <Shirt size={19} aria-hidden="true" />
+                  </span>
+                  <h3>{product.title}</h3>
+                  <p>{product.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--tint">
+        <div className="container quality-layout">
+          <div className="quality-intro">
+            <p className="eyebrow">Made for everyday work</p>
+            <h2>Comfort and quality in every detail.</h2>
+          </div>
+          <div className="quality-grid">
+            {qualityPoints.map((point) => {
+              const Icon = point.icon;
+              return (
+                <div className="quality-point" key={point.title}>
+                  <span><Icon size={21} aria-hidden="true" /></span>
+                  <p>{point.title}</p>
+                  <Check className="quality-point__check" size={17} aria-hidden="true" />
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="section quote-section" id="catalog">
+        <div className="container quote-layout">
+          <div className="quote-copy">
+            <p className="eyebrow">Catalog &amp; bulk quotes</p>
+            <h2>Let&apos;s outfit your healthcare team.</h2>
+            <p>
+              Tell us what garments and quantities you&apos;re looking for.
+              Our team will help with the catalog and customization options.
+            </p>
+          </div>
+          <div className="quote-card">
+            <InquiryForm defaultService="Medical Uniforms" />
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}

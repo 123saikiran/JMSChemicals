@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none" role="img" aria-labelledby="title">
+      <title id="title">Security officer at an industrial facility</title>
+      <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1eaf2"/><stop offset="1" stop-color="#d5e8e4"/></linearGradient><linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+      <rect width="1200" height="800" fill="url(#bg)"/>
+      <circle cx="1010" cy="125" r="210" fill="#fff" opacity=".27"/><circle cx="112" cy="700" r="210" fill="#315a7c" opacity=".07"/>
+      <path d="M0 611q270-93 568-25t632-13v227H0z" fill="#dce9e6" opacity=".83"/>
+      <path d="M0 679q306-54 620-10t580-8" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/>
+      <path d="M70 615h1060" stroke="#9bb1b0" stroke-width="3" opacity=".24"/><g opacity=".75"><circle cx="1047" cy="132" r="16" fill="#fff"/><circle cx="1079" cy="161" r="7" fill="#315a7c"/><path d="M157 257q25-40 48 0m-24-25v51" fill="none" stroke="#315a7c" stroke-width="5" stroke-linecap="round" opacity=".43"/></g><g opacity=".75"><path d="M120 487V292l150-92 136 89v198zM708 487V265l164-81 171 82v221z" fill="#c7d8d8" stroke="#8ea9ae" stroke-width="6"/><path d="M152 322h80v71h-80zm115-42h74v113h-74zm488 24h81v90h-81zm111-47h76v137h-76z" fill="#9ebfc7" stroke="#eff6f2" stroke-width="8"/><path d="M103 489h1003" stroke="#758f96" stroke-width="12"/></g><g transform="translate(490 245) scale(1.08)">
+      <ellipse cx="91" cy="331" rx="67" ry="13" fill="#56717a" opacity=".14"/>
+      <path d="M56 207l-7 99 30 3 17-75 10 75 29-3-7-103" fill="#253b56"/>
+      <path d="M47 302l31 2-2 17H41q-7-7 6-19ZM106 304l30-4 9 18h-40q-6-5 1-14Z" fill="#263a50"/>
+      <path d="M49 105q3-15 17-20h49q16 4 20 21l12 94q-27 19-112 0z" fill="#416c72"/>
+      <path d="M54 111l-23 74q-2 10 8 14l9 2 31-63M130 112l24 69q4 12-6 17l-9 5-28-63" fill="#416c72" stroke="#416c72" stroke-width="8" stroke-linecap="round"/>
+      <path d="M73 87h39v29q-17 20-39 0z" fill="#d99a72"/>
+      <ellipse cx="92" cy="55" rx="35" ry="42" fill="#e6b18a"/>
+      <path d="M57 53q-5-40 31-45 40-3 42 39-12-11-18-29-21 17-55 16z" fill="#35404a"/>
+      <path d="M53 39q39 4 82-8l-1 13q-41 13-79 7z" fill="#273c59"/>
+      <circle cx="80" cy="59" r="3" fill="#263747"/><circle cx="105" cy="59" r="3" fill="#263747"/>
+      <path d="M84 75q8 6 16 0" fill="none" stroke="#9b5b54" stroke-width="3" stroke-linecap="round"/>
+      <path d="M82 124h20v48H82z" fill="#fff" opacity=".16"/>
+      
+    </g><g transform="translate(282 282)"><path d="M55 0l48 18v41q-4 40-48 63Q11 99 7 59V18z" fill="#fff" stroke="#8cacb3" stroke-width="5"/><path d="M31 59l16 16 33-38" fill="none" stroke="#4e946d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M781 196v-46h43v46m80 0v-70h48v70" fill="none" stroke="#7d9ca1" stroke-width="9"/><circle cx="989" cy="218" r="16" fill="#e1b46c"/><path d="M1000 217h74" stroke="#e1b46c" stroke-width="8" stroke-linecap="round"/>
+      <path d="M0 0h1200v105H0z" fill="url(#shine)" opacity=".26"/>
+    </svg>

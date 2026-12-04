@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none" role="img" aria-labelledby="title">
+      <title id="title">Office housekeeping and cleaning equipment</title>
+      <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1f0e8"/><stop offset="1" stop-color="#d5e5ee"/></linearGradient><linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+      <rect width="1200" height="800" fill="url(#bg)"/>
+      <circle cx="1010" cy="125" r="210" fill="#fff" opacity=".27"/><circle cx="112" cy="700" r="210" fill="#4b9566" opacity=".07"/>
+      <path d="M0 611q270-93 568-25t632-13v227H0z" fill="#dce9e6" opacity=".83"/>
+      <path d="M0 679q306-54 620-10t580-8" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/>
+      <path d="M70 615h1060" stroke="#9bb1b0" stroke-width="3" opacity=".24"/><g opacity=".75"><circle cx="1047" cy="132" r="16" fill="#fff"/><circle cx="1079" cy="161" r="7" fill="#4b9566"/><path d="M157 257q25-40 48 0m-24-25v51" fill="none" stroke="#4b9566" stroke-width="5" stroke-linecap="round" opacity=".43"/></g><g opacity=".84"><rect x="86" y="115" width="1028" height="391" rx="22" fill="#fff" opacity=".53"/><path d="M130 145h940v300H130z" fill="#c7dce3"/><path d="M130 296h940M440 145v300M750 145v300" stroke="#fff" stroke-width="15" opacity=".83"/><path d="M130 456h940v18H130z" fill="#a8c0c5"/><rect x="165" y="490" width="873" height="24" rx="12" fill="#9bb4b6" opacity=".36"/></g><rect x="725" y="287" width="215" height="157" rx="12" fill="#fff" stroke="#c2d4d7" stroke-width="5"/><rect x="746" y="308" width="173" height="89" rx="6" fill="#cfe4e6"/><path d="M767 422h133" stroke="#88a9aa" stroke-width="9" stroke-linecap="round"/><path d="M763 480h167" stroke="#668c86" stroke-width="8" stroke-linecap="round"/><g transform="translate(435 264) scale(0.98)">
+      <ellipse cx="91" cy="331" rx="67" ry="13" fill="#56717a" opacity=".14"/>
+      <path d="M56 207l-7 99 30 3 17-75 10 75 29-3-7-103" fill="#264863"/>
+      <path d="M47 302l31 2-2 17H41q-7-7 6-19ZM106 304l30-4 9 18h-40q-6-5 1-14Z" fill="#263a50"/>
+      <path d="M49 105q3-15 17-20h49q16 4 20 21l12 94q-27 19-112 0z" fill="#4b956b"/>
+      <path d="M54 111l-23 74q-2 10 8 14l9 2 31-63M130 112l24 69q4 12-6 17l-9 5-28-63" fill="#4b956b" stroke="#4b956b" stroke-width="8" stroke-linecap="round"/>
+      <path d="M73 87h39v29q-17 20-39 0z" fill="#d99a72"/>
+      <ellipse cx="92" cy="55" rx="35" ry="42" fill="#e6b18a"/>
+      <path d="M57 53q-5-40 31-45 40-3 42 39-12-11-18-29-21 17-55 16z" fill="#35404a"/>
+      <path d="M53 39q39 4 82-8l-1 13q-41 13-79 7z" fill="#294d6b"/>
+      <circle cx="80" cy="59" r="3" fill="#263747"/><circle cx="105" cy="59" r="3" fill="#263747"/>
+      <path d="M84 75q8 6 16 0" fill="none" stroke="#9b5b54" stroke-width="3" stroke-linecap="round"/>
+      <path d="M82 124h20v48H82z" fill="#fff" opacity=".16"/>
+      <rect x="113" y="126" width="40" height="58" rx="4" fill="#f7f4eb" stroke="#bdc9ce" stroke-width="3"/><path d="M121 140h24M121 150h24M121 160h18" stroke="#89a69a" stroke-width="3" stroke-linecap="round"/>
+    </g><g transform="translate(864 434)"><rect width="105" height="69" rx="10" fill="#fff" stroke="#9ab4ab" stroke-width="4"/><path d="M20 17h65M20 32h45" stroke="#73a288" stroke-width="6" stroke-linecap="round"/><circle cx="21" cy="73" r="10" fill="#506a76"/><circle cx="84" cy="73" r="10" fill="#506a76"/></g><path d="M170 485q37-69 72-1M178 482v-68m-8 39q-35-25-37-52m46 24q28-29 53-32" fill="none" stroke="#629b72" stroke-width="8" stroke-linecap="round"/>
+      <path d="M0 0h1200v105H0z" fill="url(#shine)" opacity=".26"/>
+    </svg>

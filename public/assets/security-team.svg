@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none" role="img" aria-labelledby="title">
+      <title id="title">Workplace security officer and team</title>
+      <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1eaf2"/><stop offset="1" stop-color="#d5e8e4"/></linearGradient><linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+      <rect width="1200" height="800" fill="url(#bg)"/>
+      <circle cx="1010" cy="125" r="210" fill="#fff" opacity=".27"/><circle cx="112" cy="700" r="210" fill="#315a7c" opacity=".07"/>
+      <path d="M0 611q270-93 568-25t632-13v227H0z" fill="#dce9e6" opacity=".83"/>
+      <path d="M0 679q306-54 620-10t580-8" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/>
+      <path d="M70 615h1060" stroke="#9bb1b0" stroke-width="3" opacity=".24"/><g opacity=".75"><circle cx="1047" cy="132" r="16" fill="#fff"/><circle cx="1079" cy="161" r="7" fill="#315a7c"/><path d="M157 257q25-40 48 0m-24-25v51" fill="none" stroke="#315a7c" stroke-width="5" stroke-linecap="round" opacity=".43"/></g><g opacity=".84"><rect x="86" y="115" width="1028" height="391" rx="22" fill="#fff" opacity=".53"/><path d="M130 145h940v300H130z" fill="#c7dce3"/><path d="M130 296h940M440 145v300M750 145v300" stroke="#fff" stroke-width="15" opacity=".83"/><path d="M130 456h940v18H130z" fill="#a8c0c5"/><rect x="165" y="490" width="873" height="24" rx="12" fill="#9bb4b6" opacity=".36"/></g><g transform="translate(760 347)"><rect width="182" height="142" rx="15" fill="#f9fcfb" stroke="#9ab4bb" stroke-width="5"/><rect x="21" y="22" width="140" height="54" rx="7" fill="#c9e0e1"/><circle cx="51" cy="48" r="9" fill="#5f9a77"/><circle cx="88" cy="48" r="9" fill="#e5b26e"/><path d="M25 102h131" stroke="#9ab4bb" stroke-width="7" stroke-linecap="round"/><path d="M37 124h109" stroke="#d5e1df" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(421 245) scale(1.08)">
+      <ellipse cx="91" cy="331" rx="67" ry="13" fill="#56717a" opacity=".14"/>
+      <path d="M56 207l-7 99 30 3 17-75 10 75 29-3-7-103" fill="#253b56"/>
+      <path d="M47 302l31 2-2 17H41q-7-7 6-19ZM106 304l30-4 9 18h-40q-6-5 1-14Z" fill="#263a50"/>
+      <path d="M49 105q3-15 17-20h49q16 4 20 21l12 94q-27 19-112 0z" fill="#315a7d"/>
+      <path d="M54 111l-23 74q-2 10 8 14l9 2 31-63M130 112l24 69q4 12-6 17l-9 5-28-63" fill="#315a7d" stroke="#315a7d" stroke-width="8" stroke-linecap="round"/>
+      <path d="M73 87h39v29q-17 20-39 0z" fill="#d99a72"/>
+      <ellipse cx="92" cy="55" rx="35" ry="42" fill="#e6b18a"/>
+      <path d="M57 53q-5-40 31-45 40-3 42 39-12-11-18-29-21 17-55 16z" fill="#35404a"/>
+      <path d="M53 39q39 4 82-8l-1 13q-41 13-79 7z" fill="#273c59"/>
+      <circle cx="80" cy="59" r="3" fill="#263747"/><circle cx="105" cy="59" r="3" fill="#263747"/>
+      <path d="M84 75q8 6 16 0" fill="none" stroke="#9b5b54" stroke-width="3" stroke-linecap="round"/>
+      <path d="M82 124h20v48H82z" fill="#fff" opacity=".16"/>
+      
+    </g><g transform="translate(282 282)"><path d="M55 0l48 18v41q-4 40-48 63Q11 99 7 59V18z" fill="#fff" stroke="#8cacb3" stroke-width="5"/><path d="M31 59l16 16 33-38" fill="none" stroke="#4e946d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <path d="M0 0h1200v105H0z" fill="url(#shine)" opacity=".26"/>
+    </svg>
