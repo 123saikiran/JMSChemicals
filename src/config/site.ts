@@ -6,7 +6,7 @@ type Contact = {
 };
 
 export const site = {
-  name: "Jamuna Manpower Services & Chemicals",
+  name: "Jamuna Manpower Services",
   shortName: "JMS",
   tagline: "Quality People. Quality Chemicals. Trusted Service.",
   domain: "https://jmschemicals.vercel.app",

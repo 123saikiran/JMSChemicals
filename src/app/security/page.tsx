@@ -2,7 +2,7 @@ import { ServicePage } from "@/components/service-page";
 import { createPageMetadata } from "@/config/seo";
 
 export const metadata = createPageMetadata(
-  "Security Services in Telangana | Hyderabad & Secunderabad",
+  "Security Guard Services in Hyderabad & Medchal",
   "Trained and disciplined security personnel for corporate, hospital, industrial and institutional sites across Telangana, with a primary focus on Medchal, Hyderabad and Secunderabad.",
   "/security",
 );
@@ -11,7 +11,7 @@ export default function SecurityPage() {
   return (
     <ServicePage
       eyebrow="Security services"
-      title="People and places, better protected."
+      title="Security guards in Hyderabad and Medchal"
       subtitle="Ensuring Safety & Protection"
       description="JMS provides trained, disciplined security personnel and practical risk and safety support for organizations across Telangana, with a primary focus on Medchal, Hyderabad and Secunderabad."
       defaultService="Security Services"

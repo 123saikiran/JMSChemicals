@@ -5,7 +5,7 @@ import { createPageMetadata } from "@/config/seo";
 import { getWhatsAppLink, site } from "@/config/site";
 
 export const metadata = createPageMetadata(
-  "Contact JMS | Request a B2B Quote",
+  "Contact Jamuna Manpower Services in Medchal",
   "Contact JMS for housekeeping, security, chemicals and medical uniform inquiries across Telangana, with a primary focus on Medchal, Hyderabad and Secunderabad.",
   "/contact",
 );

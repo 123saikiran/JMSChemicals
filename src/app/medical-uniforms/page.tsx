@@ -13,7 +13,7 @@ import { createPageMetadata } from "@/config/seo";
 import { getWhatsAppLink } from "@/config/site";
 
 export const metadata = createPageMetadata(
-  "Medical Uniforms & Scrubs in Telangana | Hyderabad",
+  "Medical Uniforms & Scrubs in Hyderabad",
   "Nursing uniforms, scrubs, patient wear and wrap-around gowns for healthcare teams across Telangana, with a primary focus on Hyderabad and nearby areas.",
   "/medical-uniforms",
 );

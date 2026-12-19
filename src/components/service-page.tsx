@@ -81,12 +81,8 @@ export function ServicePage({
           <div className="section-heading section-heading--row">
             <div>
               <p className="eyebrow">A closer look</p>
-              <h2>Visuals for every service</h2>
+              <h2>{defaultService} at work</h2>
             </div>
-            <p>
-              These custom illustrations can be replaced with JMS team and
-              product photography whenever it is ready.
-            </p>
           </div>
           <div className="gallery-grid">
             {gallery.map(({ label, src }, index) => (

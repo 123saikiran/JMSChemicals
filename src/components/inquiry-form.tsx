@@ -3,9 +3,11 @@
 import { FormEvent, useState } from "react";
 import { createClient } from "@supabase/supabase-js";
 import { ArrowRight, CheckCircle2, LoaderCircle } from "lucide-react";
+import { BulkProducts } from "./bulk-products";
 import { site } from "@/config/site";
 
 const serviceOptions = [
+  "Manpower Supply",
   "Housekeeping Services",
   "Security Services",
   "Cleaning Chemicals",
@@ -54,6 +56,7 @@ export function InquiryForm({
   defaultService = "",
   compact = false,
 }: InquiryFormProps) {
+  const [service, setService] = useState(defaultService);
   const [submitting, setSubmitting] = useState(false);
   const [submittedValues, setSubmittedValues] =
     useState<InquiryValues | null>(null);
@@ -81,7 +84,12 @@ export function InquiryForm({
       preferred_contact_mode: String(
         formData.get("preferred_contact_mode") ?? "Callback",
       ),
-      message: String(formData.get("message") ?? "").trim(),
+      message: [
+        formData.get("products"),
+        formData.get("tender") && "Tender reference: " + formData.get("tender"),
+        formData.get("deadline") && "Quote required by: " + formData.get("deadline"),
+        String(formData.get("message") ?? "").trim(),
+      ].filter(Boolean).join("\n"),
     };
 
     if (!/^[+\d][\d\s()-]{7,19}$/.test(values.phone_number)) {
@@ -249,7 +257,8 @@ export function InquiryForm({
           </span>
           <select
             name="service_category"
-            defaultValue={defaultService}
+            value={service}
+            onChange={event => setService(event.target.value)}
             required
           >
             <option value="" disabled>
@@ -262,6 +271,7 @@ export function InquiryForm({
             ))}
           </select>
         </label>
+        {service === "Cleaning Chemicals" && <BulkProducts />}
         {!compact && (
           <>
             <label>
@@ -269,7 +279,7 @@ export function InquiryForm({
               <input
                 name="estimated_requirement"
                 type="text"
-                placeholder="e.g. 10 staff, 100 uniforms"
+                placeholder={service === "Cleaning Chemicals" ? "e.g. Monthly delivery" : "e.g. 10 staff, 100 uniforms"}
               />
             </label>
             <label>
@@ -281,10 +291,18 @@ export function InquiryForm({
             </label>
           </>
         )}
+        <details className="form-grid__full tender-fields">
+          <summary>Include a tender or RFQ deadline</summary>
+          <div className="form-grid">
+            <label>Reference number<input name="tender" maxLength={120} /></label>
+            <label>Quote required by<input type="date" name="deadline" /></label>
+          </div>
+        </details>
         <label className="form-grid__full">
           <span className="form-grid__label">How can we help?</span>
           <textarea
             name="message"
+            maxLength={1200}
             rows={compact ? 3 : 4}
             placeholder="Tell us a little about your requirement"
           />
@@ -313,8 +331,7 @@ export function InquiryForm({
         )}
       </button>
       <p className="form-note">
-        Your details are sent to the JMS team by email only to respond to this
-        inquiry.
+        JMS uses your contact details to respond to your enquiry.
       </p>
     </form>
   );

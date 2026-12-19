@@ -7,6 +7,7 @@ import { getWhatsAppLink, site } from "@/config/site";
 
 const links = [
   { label: "Home", href: "/" },
+  { label: "Manpower", href: "/manpower" },
   { label: "Housekeeping", href: "/housekeeping" },
   { label: "Security", href: "/security" },
   { label: "Cleaning Chemicals", href: "/chemicals" },

@@ -2,7 +2,7 @@ import { ServicePage } from "@/components/service-page";
 import { createPageMetadata } from "@/config/seo";
 
 export const metadata = createPageMetadata(
-  "Housekeeping Services in Telangana | Medchal & Hyderabad",
+  "Housekeeping Services in Hyderabad & Medchal",
   "Professional housekeeping for offices, hospitals and institutions across Telangana, with a primary focus on Medchal, Hyderabad and Secunderabad.",
   "/housekeeping",
 );
@@ -11,7 +11,7 @@ export default function HousekeepingPage() {
   return (
     <ServicePage
       eyebrow="Housekeeping services"
-      title="A cleaner, fresher workplace—every day."
+      title="Housekeeping services in Hyderabad"
       subtitle="Professional Housekeeping for Offices, Hospitals & Institutions"
       description="Dependable housekeeping support to help your people and premises feel cared for. JMS serves businesses and institutions across Telangana, with a primary focus on Medchal, Hyderabad and Secunderabad."
       defaultService="Housekeeping Services"

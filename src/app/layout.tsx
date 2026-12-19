@@ -8,7 +8,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: "Jamuna Manpower Services & Chemicals | JMS",
+    default: "Jamuna Manpower Services & JMS Chemicals",
     template: "%s | JMS",
   },
   description:
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: site.name,
-    title: "Jamuna Manpower Services & Chemicals | JMS",
+    title: "Jamuna Manpower Services & JMS Chemicals",
     description: site.tagline,
     url: site.domain,
     images: [
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jamuna Manpower Services & Chemicals | JMS",
+    title: "Jamuna Manpower Services & JMS Chemicals",
     description: site.tagline,
     images: ["/opengraph-image"],
   },
@@ -57,6 +57,7 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": site.domain + "/#localbusiness",
   name: site.name,
   url: site.domain,
   email: site.email,
@@ -65,7 +66,7 @@ const localBusinessSchema = {
   address: {
     "@type": "PostalAddress",
     streetAddress: "H.No. 3-4, Gundla Pochampally",
-    addressLocality: "Medchal",
+    addressLocality: "Gundla Pochampally",
     addressRegion: "Telangana",
     postalCode: "500014",
     addressCountry: "IN",
@@ -96,7 +97,7 @@ export default function RootLayout({
       <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c") }}
         />
         <SiteHeader />
         {children}
