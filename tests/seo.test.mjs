@@ -42,3 +42,22 @@ for (const url of urls) {
     }
   });
 }
+
+test("Both Search Console owners have distinct tags on the home page", () => {
+  const head = read("index.html").split("</head>")[0];
+  const tags = [...head.matchAll(/name="google-site-verification" content="([^"]+)"/g)];
+  assert.equal(new Set(tags.map(tag => tag[1])).size, 2);
+});
+
+test("Quotation tools remain linked, downloadable and excluded from indexing", () => {
+  assert.match(read("index.html"), /href="\/quotation"/);
+  for (const [name, other] of [
+    ["quotation", "quotation/cleaning-chemicals"],
+    ["quotation/cleaning-chemicals", "quotation"],
+  ]) {
+    const html = read(name + ".html");
+    assert.match(html, /name="robots" content="noindex/);
+    assert.ok(html.includes('href="/' + other + '"'));
+    assert.match(html, /Download PDF/);
+  }
+});

@@ -6,7 +6,7 @@ import { getWhatsAppLink, site } from "@/config/site";
 
 export const metadata = createPageMetadata(
   "Contact Jamuna Manpower Services in Medchal",
-  "Contact JMS for housekeeping, security, chemicals and medical uniform inquiries across Telangana, with a primary focus on Medchal, Hyderabad and Secunderabad.",
+  "Call, WhatsApp or request a quote from Jamuna Manpower Services in Gundla Pochampally, Medchal. Serving Hyderabad, Secunderabad and businesses across Telangana.",
   "/contact",
 );
 

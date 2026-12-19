@@ -7,7 +7,7 @@ import { BulkProducts } from "./bulk-products";
 import { site } from "@/config/site";
 
 const serviceOptions = [
-  "Manpower Supply",
+  "Manpower Services",
   "Housekeeping Services",
   "Security Services",
   "Cleaning Chemicals",

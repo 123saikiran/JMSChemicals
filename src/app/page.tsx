@@ -22,7 +22,7 @@ import { site } from "@/config/site";
 export const metadata = {
   ...createPageMetadata(
     "Jamuna Manpower Services & JMS Chemicals in Hyderabad",
-    "Find contract staff, security guards, housekeeping, medical uniforms and bulk cleaning supplies from JMS Chemicals in Hyderabad, Medchal and Secunderabad.",
+    "Jamuna Manpower Services provides staffing, security and housekeeping in Hyderabad and Medchal. Request bulk cleaning supplies from JMS Chemicals.",
     "/",
   ),
   title: {
@@ -32,12 +32,20 @@ export const metadata = {
 
 const services = [
   {
+    title: "Manpower Services",
+    href: "/manpower",
+    description:
+      "Contract staff for security, housekeeping and site support requirements.",
+    icon: UsersRound,
+    number: "01",
+  },
+  {
     title: "Housekeeping Services",
     href: "/housekeeping",
     description:
       "Trained teams and dependable daily cleaning for offices, hospitals and institutions.",
     icon: Sparkles,
-    number: "01",
+    number: "02",
   },
   {
     title: "Security Services",
@@ -45,7 +53,7 @@ const services = [
     description:
       "Disciplined security personnel and support for corporate, industrial and institutional sites.",
     icon: ShieldCheck,
-    number: "02",
+    number: "03",
   },
   {
     title: "Cleaning Chemicals",
@@ -53,7 +61,7 @@ const services = [
     description:
       "Purpose-matched cleaning and hygiene products for hospitality and institutional use.",
     icon: FlaskConical,
-    number: "03",
+    number: "04",
     badge: "Bulk quotes available",
   },
   {
@@ -62,31 +70,24 @@ const services = [
     description:
       "Comfortable healthcare apparel with custom colours, sizing and branding options.",
     icon: HeartPulse,
-    number: "04",
-  },
-  {
-    title: "Manpower Supply",
-    href: "/manpower",
-    description: "Plan staffing by role, shift and headcount for one site or several locations.",
-    icon: UsersRound,
     number: "05",
   },
 ];
 
 const trustItems = [
   {
-    title: "Quality products",
-    description: "Thoughtful products for everyday professional use.",
+    title: "Workplace supplies",
+    description: "Cleaning products and medical uniforms for business needs.",
     icon: BadgeCheck,
   },
   {
-    title: "Trained team",
-    description: "Experienced people focused on dependable service.",
+    title: "Staffing support",
+    description: "Security, housekeeping and site support enquiries.",
     icon: UsersRound,
   },
   {
-    title: "Reliable service",
-    description: "Timely support shaped around your operating needs.",
+    title: "Local coordination",
+    description: "Discuss site location, roles and schedules with the JMS team.",
     icon: BriefcaseBusiness,
   },
 ];
@@ -122,12 +123,15 @@ export default function Home() {
             <p className="hero__tagline">{site.tagline}</p>
             <p className="hero__description">
               We provide contract staff, housekeeping, security and medical uniforms
-              across Hyderabad, Medchal and Secunderabad. Order cleaning supplies
-              in bulk from <Link href="/chemicals">JMS Chemicals</Link>.
+              across Hyderabad, Medchal and Secunderabad. Request bulk cleaning
+              supplies from <Link href="/chemicals">JMS Chemicals</Link>.
             </p>
             <div className="hero__actions">
               <Link className="button button--primary" href="#inquiry">
                 Get a B2B quote <ArrowRight size={17} aria-hidden="true" />
+              </Link>
+              <Link className="button button--outline" href="/quotation">
+                Create a manpower quotation
               </Link>
               <a
                 className="button button--outline"
@@ -214,7 +218,7 @@ export default function Home() {
                     <span className="service-card__badge">{service.badge}</span>
                   )}
                   <span className="service-card__link">
-                    Explore service <ArrowRight size={16} aria-hidden="true" />
+                    {service.title} <ArrowRight size={16} aria-hidden="true" />
                   </span>
                 </Link>
               );

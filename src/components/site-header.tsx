@@ -12,6 +12,7 @@ const links = [
   { label: "Security", href: "/security" },
   { label: "Cleaning Chemicals", href: "/chemicals" },
   { label: "Medical Uniforms", href: "/medical-uniforms" },
+  { label: "Create Quotation", href: "/quotation" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -45,7 +46,7 @@ export function SiteHeader() {
         <Link
           className="brand"
           href="/"
-          aria-label="Jamuna Manpower Services & Chemicals home"
+          aria-label="Jamuna Manpower Services home"
           onClick={() => setMenuOpen(false)}
         >
           <span className="brand__symbol" aria-hidden="true">

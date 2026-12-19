@@ -8,13 +8,16 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: "Jamuna Manpower Services & JMS Chemicals",
+    default: "Jamuna Manpower Services | JMS",
     template: "%s | JMS",
   },
   description:
-    "Housekeeping, security, cleaning chemicals and medical uniforms for businesses across Telangana, with a primary focus on Medchal, Hyderabad and Secunderabad.",
+    "Jamuna Manpower Services supplies contract staff, housekeeping, security, cleaning supplies and medical uniforms to businesses across Telangana, with a focus on Hyderabad, Medchal and Secunderabad.",
   verification: {
-    google: "Vx3LZc1FpZaMXvxzWcn9IFIKxt8Bt_fcXhnm42NW6aQ",
+    google: [
+      "Vx3LZc1FpZaMXvxzWcn9IFIKxt8Bt_fcXhnm42NW6aQ",
+      "Yos1l2ptZbDH1eyvtuPa0E8_-8_4FTpyYS_Zjy3VcXU",
+    ],
   },
   alternates: {
     canonical: "/",
@@ -34,7 +37,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: site.name,
-    title: "Jamuna Manpower Services & JMS Chemicals",
+    title: "Jamuna Manpower Services | JMS",
     description: site.tagline,
     url: site.domain,
     images: [
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jamuna Manpower Services & JMS Chemicals",
+    title: "Jamuna Manpower Services | JMS",
     description: site.tagline,
     images: ["/opengraph-image"],
   },
@@ -57,9 +60,11 @@ export const metadata: Metadata = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": site.domain + "/#localbusiness",
+  "@id": `${site.domain}/#localbusiness`,
   name: site.name,
   url: site.domain,
+  description:
+    "Manpower supply, housekeeping, security personnel, cleaning products and medical uniforms for businesses and institutions across Telangana.",
   email: site.email,
   telephone: site.contacts.map((contact) => contact.phone),
   slogan: site.tagline,
@@ -81,11 +86,11 @@ const localBusinessSchema = {
     "Balanagar",
   ],
   knowsAbout: [
-    "Manpower services in Medchal",
-    "Security agency in Hyderabad and Secunderabad",
-    "Housekeeping services Telangana",
-    "Cleaning chemicals supplier Medchal",
-    "Medical uniforms Hyderabad",
+    "Contract manpower supply",
+    "Housekeeping services",
+    "Security guard services",
+    "Institutional cleaning products",
+    "Medical uniforms",
   ],
 };
 
@@ -93,11 +98,13 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en-IN" data-scroll-behavior="smooth">
       <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c") }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(localBusinessSchema).replace(/</g, "\\u003c"),
+          }}
         />
         <SiteHeader />
         {children}

@@ -3,7 +3,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { site } from "@/config/site";
 
 const serviceLinks = [
-  { label: "Manpower", href: "/manpower" },
+  { label: "Manpower Services", href: "/manpower" },
   { label: "Housekeeping Services", href: "/housekeeping" },
   { label: "Security Services", href: "/security" },
   { label: "Cleaning Chemicals", href: "/chemicals" },
